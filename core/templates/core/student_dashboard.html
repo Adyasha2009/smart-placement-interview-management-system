@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'core/style.css' %}">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>👋 Welcome, {{ user.username }}</h2>
+
+    <!-- PROFILE CARD -->
+    <div class="card">
+        <h3>🎓 Your Profile</h3>
+        <p><b>Name:</b> {{ student.name }}</p>
+        <p><b>Email:</b> {{ student.email }}</p>
+        <p><b>Branch:</b> {{ student.branch }}</p>
+        <p><b>Year:</b> {{ student.year }}</p>
+        <p><b>CGPA:</b> {{ student.cgpa }}</p>
+    </div>
+
+    <!-- COUNTS -->
+    <div class="stats">
+        <div class="stat-box">
+            <h3>📊 Total</h3>
+            <p>{{ total_interviews }}</p>
+        </div>
+        <div class="stat-box upcoming">
+            <h3>⏳ Upcoming</h3>
+            <p>{{ upcoming_count }}</p>
+        </div>
+        <div class="stat-box past">
+            <h3>✅ Past</h3>
+            <p>{{ past_count }}</p>
+        </div>
+    </div>
+
+    <!-- UPCOMING -->
+    <div class="card">
+        <h3>⏳ Upcoming Interviews</h3>
+        {% if upcoming_interviews %}
+            {% for interview in upcoming_interviews %}
+                <div class="interview upcoming-box">
+                    <span>{{ interview.company_name }} — {{ interview.interview_date }}</span>
+                    <span class="badge scheduled">{{ interview.status }}</span>
+                </div>
+            {% endfor %}
+        {% else %}
+            <p>No upcoming interviews</p>
+        {% endif %}
+    </div>
+
+    <!-- PAST -->
+    <div class="card">
+        <h3>✅ Past Interviews</h3>
+        {% if past_interviews %}
+            {% for interview in past_interviews %}
+                <div class="interview past-box">
+                    <span>{{ interview.company_name }} — {{ interview.interview_date }}</span>
+                    <span class="badge done">{{ interview.status }}</span>
+                </div>
+            {% endfor %}
+        {% else %}
+            <p>No past interviews</p>
+        {% endif %}
+    </div>
+
+    <a href="{% url 'logout' %}" class="logout">🚪 Logout</a>
+
+</div>
+
+</body>
+</html>

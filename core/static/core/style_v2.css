@@ -1,0 +1,166 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+ul {
+    list-style-type: square;
+}
+
+a {
+    text-decoration: none;
+    color: red;
+    font-weight: bold;
+}
+/* ---------- DASHBOARD LAYOUT ---------- */
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.section {
+    margin-top: 25px;
+}
+
+.card {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.logout-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 18px;
+    background: #dc3545;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.logout-btn:hover {
+    background: #b52a37;
+}
+/* ---------- APP LIKE UI ---------- */
+
+body {
+    background: linear-gradient(135deg, #eef2f3, #ffffff);
+}
+
+/* Header feel */
+h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin-bottom: 12px;
+    border-left: 5px solid #0d6efd;
+    padding-left: 10px;
+}
+
+/* Cards animation */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Interview items */
+.card::before {
+    content: "📌 ";
+}
+
+/* Logout button modern */
+.logout-btn {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.logout-btn:hover {
+    opacity: 0.9;
+}
+
+/* Mobile friendly */
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+}
+/* ---------- PREMIUM UI ---------- */
+
+/* Glass effect container */
+.container {
+    backdrop-filter: blur(6px);
+    background: rgba(255, 255, 255, 0.85);
+}
+
+/* Premium heading */
+h2 {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Section title premium */
+h3 {
+    color: #0d6efd;
+    font-weight: 600;
+}
+
+/* Card premium border + glow */
+.card {
+    border-left: 5px solid #0d6efd;
+}
+
+/* Status color idea (future ready) */
+.card small {
+    color: #555;
+}
+
+/* Premium logout */
+.logout-btn {
+    box-shadow: 0 6px 15px rgba(255, 75, 43, 0.4);
+}
+
+/* Smooth overall feel */
+* {
+    transition: all 0.2s ease-in-out;
+}
+/* ---------- STATUS BADGES ---------- */
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.badge-scheduled {
+    background: #0d6efd;
+    color: white;
+}
+
+.badge-selected {
+    background: #198754;
+    color: white;
+}
+
+.badge-rejected {
+    background: #dc3545;
+    color: white;
+}

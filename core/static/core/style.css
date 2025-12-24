@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.stat-box {
+    flex: 1;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.stat-box.upcoming {
+    background: #fff7e6;
+}
+
+.stat-box.past {
+    background: #e8fff1;
+}
+
+/* Interviews */
+.interview {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.upcoming-box {
+    background: #fff3cd;
+}
+
+.past-box {
+    background: #d1f7d6;
+}
+
+/* Badges */
+.badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge.scheduled {
+    background: #ffc107;
+    color: #000;
+}
+
+.badge.done {
+    background: #28a745;
+    color: white;
+}
+
+/* Logout */
+.logout {
+    display: inline-block;
+    margin-top: 20px;
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+}
